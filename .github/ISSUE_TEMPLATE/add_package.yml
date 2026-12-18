@@ -1,0 +1,41 @@
+name: 📦 Add a package
+description: List a BinX package in the index
+title: "[Package]: "
+labels: ["new package"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: "postgres"
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      placeholder: "https://github.com/binx-lang/postgres"
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line description
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: "Apache-2.0"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: It has tests, and `binx test` passes.
+          required: true
+        - label: It has a tagged version (`git tag v0.1.0`).
+          required: true
