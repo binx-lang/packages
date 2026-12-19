@@ -1,0 +1,4 @@
+{
+  "comment": "Known security problems in BinX packages, read by `binx audit`. See README.md to report one.",
+  "advisories": []
+}
