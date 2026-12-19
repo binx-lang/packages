@@ -1,6 +1,6 @@
 # BinX packages
 
-The future package index: a list of BinX packages for searching by name, which will also feed the Packages page of the website.
+The future package index: a list of BinX packages for searching by name, which will also feed the [Packages page](https://binx-lang.org/packages) of the website.
 
 **The package manager itself works today**, without an index: packages come straight from git repositories, as in Go.
 
